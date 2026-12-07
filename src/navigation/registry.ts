@@ -16,6 +16,10 @@ import { MyPetDetailsScreen, MyPetFormScreen, MyPetsScreen } from '../screens/pe
 import {
   ComplaintDetailsScreen, ComplaintSuccessScreen, MyComplaintsScreen, NewComplaintScreen,
 } from '../screens/complaints/ComplaintScreens';
+import {
+  NGOsScreen, SheltersScreen, SupportDetailsScreen, SupportFavoritesScreen, SupportMapScreen, SupportPointsScreen, VetClinicsScreen,
+} from '../screens/support/SupportScreens';
+import { AddNetworkScreen } from '../screens/support/AddNetworkScreen';
 
 type ScreenComponent = React.ComponentType<NavProps>;
 
@@ -48,13 +52,13 @@ export const SCREENS: Partial<Record<Exclude<Screen, TabScreen>, ScreenComponent
   'animal-details': AnimalDetailsScreen,
   'animal-match': AnimalMatchScreen,
   'report-sighting': ReportSightingScreen,
-  'support-points': PlaceholderScreen,
-  'support-map': PlaceholderScreen,
-  'support-details': PlaceholderScreen,
-  'support-favorites': PlaceholderScreen,
-  'vet-clinics': PlaceholderScreen,
-  ngos: PlaceholderScreen,
-  shelters: PlaceholderScreen,
+  'support-points': SupportPointsScreen,
+  'support-map': SupportMapScreen,
+  'support-details': SupportDetailsScreen,
+  'support-favorites': SupportFavoritesScreen,
+  'vet-clinics': VetClinicsScreen,
+  ngos: NGOsScreen,
+  shelters: SheltersScreen,
   campaigns: PlaceholderScreen,
   'campaign-details': PlaceholderScreen,
   'create-campaign': PlaceholderScreen,
@@ -68,7 +72,7 @@ export const SCREENS: Partial<Record<Exclude<Screen, TabScreen>, ScreenComponent
   'my-pet-form': MyPetFormScreen,
   'my-pet-details': MyPetDetailsScreen,
   'request-detail': RequestDetailScreen,
-  'add-network': PlaceholderScreen,
+  'add-network': AddNetworkScreen,
   'edit-profile': EditProfileScreen,
   settings: SettingsScreen,
   notifications: NotificationsScreen,
