@@ -10,6 +10,7 @@ import { RequestDetailScreen, RequestsScreen } from '../screens/requests/Request
 import {
   AboutScreen, EditProfileScreen, HelpCenterScreen, NotificationsScreen, ProfileScreen, SettingsScreen,
 } from '../screens/profile/ProfileScreens';
+import { MyPetDetailsScreen, MyPetFormScreen, MyPetsScreen } from '../screens/pets/MyPetsScreens';
 
 type ScreenComponent = React.ComponentType<NavProps>;
 
@@ -18,7 +19,7 @@ export const TAB_SCREENS: Record<TabScreen, ScreenComponent> = {
   home: HomeScreen,
   map: MapScreen,
   requests: RequestsScreen,
-  'my-pets': PlaceholderScreen,
+  'my-pets': MyPetsScreen,
   profile: ProfileScreen,
 };
 
@@ -57,8 +58,8 @@ export const SCREENS: Partial<Record<Exclude<Screen, TabScreen>, ScreenComponent
   'edu-events': PlaceholderScreen,
   'edu-quiz': PlaceholderScreen,
   'edu-favorites': PlaceholderScreen,
-  'my-pet-form': PlaceholderScreen,
-  'my-pet-details': PlaceholderScreen,
+  'my-pet-form': MyPetFormScreen,
+  'my-pet-details': MyPetDetailsScreen,
   'request-detail': RequestDetailScreen,
   'add-network': PlaceholderScreen,
   'edit-profile': EditProfileScreen,
