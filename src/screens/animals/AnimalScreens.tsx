@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Alert, Image, Linking, Modal, Pressable, ScrollView, Share, TextInput, View } from 'react-native';
+import type { ScrollViewInstance } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import {
   AlertTriangle, Calendar, Camera, Check, CheckCircle, ChevronRight, Clock, Edit2, Eye, Filter, Lightbulb, MapPin,
@@ -266,7 +267,7 @@ export function LostAnimalScreen({ navigate, goBack, params }: NavProps) {
   const [extras, setExtras] = useState({ microchip: editingAnimal?.microchip ?? false, collar: editingAnimal?.collar ?? false });
   const [loading, setLoading] = useState(false);
   const photos = usePhotoPicker(5, editingAnimal?.photo ? [editingAnimal.photo] : []);
-  const scrollRef = useRef<ScrollView>(null);
+  const scrollRef = useRef<ScrollViewInstance>(null);
   useEffect(() => scrollRef.current?.scrollTo({ y: 0, animated: false }), [step]);
 
   const TOTAL = 4;

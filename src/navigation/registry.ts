@@ -13,6 +13,9 @@ import {
 import { AnimalDetailsScreen, AnimalListScreen, FoundAnimalScreen, LostAnimalScreen } from '../screens/animals/AnimalScreens';
 import { AnimalMatchScreen, RegisterAnimalScreen, ReportSightingScreen } from '../screens/animals/AnimalExtraScreens';
 import { MyPetDetailsScreen, MyPetFormScreen, MyPetsScreen } from '../screens/pets/MyPetsScreens';
+import {
+  ComplaintDetailsScreen, ComplaintSuccessScreen, MyComplaintsScreen, NewComplaintScreen,
+} from '../screens/complaints/ComplaintScreens';
 
 type ScreenComponent = React.ComponentType<NavProps>;
 
@@ -34,8 +37,10 @@ export const SCREENS: Partial<Record<Exclude<Screen, TabScreen>, ScreenComponent
   'forgot-password': ForgotPasswordScreen,
   permissions: PermissionsScreen,
 
-  'new-complaint': PlaceholderScreen,
-  'complaint-success': PlaceholderScreen,
+  'new-complaint': NewComplaintScreen,
+  'complaint-success': ComplaintSuccessScreen,
+  'complaint-details': ComplaintDetailsScreen,
+  'my-complaints': MyComplaintsScreen,
   'lost-animal': LostAnimalScreen,
   'found-animal': FoundAnimalScreen,
   'register-animal': RegisterAnimalScreen,
