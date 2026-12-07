@@ -10,6 +10,8 @@ import { RequestDetailScreen, RequestsScreen } from '../screens/requests/Request
 import {
   AboutScreen, EditProfileScreen, HelpCenterScreen, NotificationsScreen, ProfileScreen, SettingsScreen,
 } from '../screens/profile/ProfileScreens';
+import { AnimalDetailsScreen, AnimalListScreen, FoundAnimalScreen, LostAnimalScreen } from '../screens/animals/AnimalScreens';
+import { AnimalMatchScreen, RegisterAnimalScreen, ReportSightingScreen } from '../screens/animals/AnimalExtraScreens';
 import { MyPetDetailsScreen, MyPetFormScreen, MyPetsScreen } from '../screens/pets/MyPetsScreens';
 
 type ScreenComponent = React.ComponentType<NavProps>;
@@ -34,13 +36,13 @@ export const SCREENS: Partial<Record<Exclude<Screen, TabScreen>, ScreenComponent
 
   'new-complaint': PlaceholderScreen,
   'complaint-success': PlaceholderScreen,
-  'lost-animal': PlaceholderScreen,
-  'found-animal': PlaceholderScreen,
-  'register-animal': PlaceholderScreen,
-  'animal-list': PlaceholderScreen,
-  'animal-details': PlaceholderScreen,
-  'animal-match': PlaceholderScreen,
-  'report-sighting': PlaceholderScreen,
+  'lost-animal': LostAnimalScreen,
+  'found-animal': FoundAnimalScreen,
+  'register-animal': RegisterAnimalScreen,
+  'animal-list': AnimalListScreen,
+  'animal-details': AnimalDetailsScreen,
+  'animal-match': AnimalMatchScreen,
+  'report-sighting': ReportSightingScreen,
   'support-points': PlaceholderScreen,
   'support-map': PlaceholderScreen,
   'support-details': PlaceholderScreen,

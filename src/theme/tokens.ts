@@ -29,6 +29,7 @@ export const FONT = {
 
 /** Cores semânticas (tailwind.config.js) para uso em props que não aceitam className. */
 export const COLORS = {
+  background: '#FFFFFF',
   foreground: '#111827',
   primary: '#0066CC',
   secondary: '#00A651',
